@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مؤسسة الفتح لتجارة المواد الغذائية</title>
+    <!-- استدعاء خط Cairo المميز للتصميم العربي -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <!-- مكتبة FontAwesome للأيقونات -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ==================== 1. الهيدر (Header) ==================== -->
+    <header class="main-header">
+        <!-- الجزء العلوي من الهيدر (الشعار والبحث) -->
+        <div class="header-top">
+            <div class="container header-top-flex">
+                <!-- الشعار والهوية -->
+                <div class="logo">
+                    <span class="logo-icon">🌾</span>
+                    <div class="logo-text">
+                        <h1>مؤسسة الفتح</h1>
+                        <p>لتجارة المواد الغذائية</p>
+                    </div>
+                </div>
+
+                <!-- شريط البحث -->
+                <div class="search-box">
+                    <input type="text" placeholder="ابحث عن منتج، قسم، أو علامة تجارية...">
+                    <button type="button"><i class="fa-solid fa-magnifying-glass"></i></button>
+                </div>
+            </div>
+        </div>
+
+        <!-- شريط التنقل الأخضر (Navbar) -->
+        <nav class="navbar">
+            <div class="container">
+                <ul class="nav-links">
+                    <li><a href="#" class="active">الرئيسية</a></li>
+                    <li><a href="#">منتجاتنا</a></li>
+                    <li><a href="#">عن المؤسسة</a></li>
+                    <li><a href="#">الموردون</a></li>
+                    <li><a href="#">اتصل بنا</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+
+    <!-- ==================== 2. البودي (Body) ==================== -->
+    <main class="main-content">
+        
+        <!-- البانر الترويجي الرئيسي (Hero Banner) -->
+        <section class="container hero-banner">
+            <div class="hero-grid">
+                <div class="hero-text">
+                    <h2>منتجات غذائية طازجة<br><span class="highlight">وبجودة عالية</span></h2>
+                    <p>نلتزم في مؤسسة الفتح بتقديم أجود أنواع السلع والمواد الغذائية التي تلبي احتياجات عائلتك ومنشأتك بأفضل الأسعار والمعايير العالمية.</p>
+                    <a href="#" class="btn-primary">تسوق الآن <i class="fa-solid fa-arrow-left"></i></a>
+                </div>
+                <div class="hero-image">
+                    <!-- صورة خضروات طازجة مطابقة للتصميم -->
+                    <img src="https://images.unsplash.com/photo-1610348725531-843dff163e2c?auto=format&fit=crop&w=800&q=80" alt="منتجات غذائية طازجة">
+                </div>
+            </div>
+        </section>
+
+        <!-- أقسام المنتجات (Categories Section) -->
+        <section class="container categories-section">
+            <div class="section-title">
+                <h2>أقسام المنتجات الأساسية</h2>
+                <div class="title-line"></div>
+            </div>
+
+            <div class="categories-grid">
+                <!-- قسم اللحوم والدواجن -->
+                <div class="category-card">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?auto=format&fit=crop&w=400&q=80" alt="اللحوم والدواجن">
+                    </div>
+                    <div class="card-info">
+                        <h3>اللحوم والدواجن</h3>
+                        <a href="#" class="btn-card">عرض المزيد</a>
+                    </div>
+                </div>
+
+                <!-- قسم الحبوب والبقوليات -->
+                <div class="category-card">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1574316071802-0d684efa7bf5?auto=format&fit=crop&w=400&q=80" alt="الحبوب والبقوليات">
+                    </div>
+                    <div class="card-info">
+                        <h3>الحبوب والبقوليات</h3>
+                        <a href="#" class="btn-card">عرض المزيد</a>
+                    </div>
+                </div>
+
+                <!-- قسم الألبان ومنتجاتها -->
+                <div class="category-card">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1528498033373-3c6c08e93d79?auto=format&fit=crop&w=400&q=80" alt="الألبان ومنتجاتها">
+                    </div>
+                    <div class="card-info">
+                        <h3>الألبان ومنتجاتها</h3>
+                        <a href="#" class="btn-card">عرض المزيد</a>
+                    </div>
+                </div>
+
+                <!-- قسم الفواكه والخضروات -->
+                <div class="category-card">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1610348725531-843dff163e2c?auto=format&fit=crop&w=400&q=80" alt="الفواكه والخضروات">
+                    </div>
+                    <div class="card-info">
+                        <h3>الفواكه والخضروات</h3>
+                        <a href="#" class="btn-card">عرض المزيد</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم مميزات الفتح (عناصر مضافة لجمالية التصميم) -->
+        <section class="features-section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>لماذا تختار مؤسسة الفتح؟</h2>
+                    <div class="title-line"></div>
+                </div>
+                
+                <div class="features-grid">
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fa-solid fa-award"></i></div>
+                        <h3>جودة مضمونة</h3>
+                        <p>جميع منتجاتنا تخضع لأعلى معايير الرقابة والسلامة الغذائية.</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fa-solid fa-truck-ramp-box"></i></div>
+                        <h3>توصيل سريع</h3>
+                        <p>أسطول نقل مجهز ومبرد لضمان وصول الشحنات طازجة وسليمة.</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fa-solid fa-tags"></i></div>
+                        <h3>أسعار منافسة</h3>
+                        <p>نقدم أفضل الأسعار لخدمة تجار الجملة والتجزئة والمستهلكين.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- ==================== 3. الفوتر (Footer) ==================== -->
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            
+            <!-- معلومات عن الشركة -->
+            <div class="footer-about">
+                <h3>مؤسسة الفتح للمواد الغذائية</h3>
+                <p>الريادة والأمانة في توريد وتجارة أجود المواد الغذائية في المنطقة. نوفر حلولاً متكاملة وتغطية واسعة لجميع احتياجات عملائنا.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+
+            <!-- روابط سريعة -->
+            <div class="footer-links">
+                <h3>روابط سريعة</h3>
+                <ul>
+                    <li><a href="#">الرئيسية</a></li>
+                    <li><a href="#">أحدث المنتجات</a></li>
+                    <li><a href="#">سياسة الخصوصية</a></li>
+                    <li><a href="#">الشروط والأحكام</a></li>
+                </ul>
+            </div>
+
+            <!-- معلومات التواصل -->
+            <div class="footer-contact">
+                <h3>اتصل بنا</h3>
+                <p><i class="fa-solid fa-phone"></i> +20 100 123 4567</p>
+                <p><i class="fa-solid fa-envelope"></i> info@alfath-foodstuff.com</p>
+                <p><i class="fa-solid fa-location-dot"></i> العنوان: القاهرة، جمهورية مصر العربية</p>
+            </div>
+
+        </div>
+
+        <!-- حقوق النشر والشريط السفلي -->
+        <div class="footer-bottom">
+            <div class="container">
+                <p>© 2026 مؤسسة الفتح لتجارة المواد الغذائية. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
